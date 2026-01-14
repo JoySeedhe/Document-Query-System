@@ -1,0 +1,45 @@
+# Improved dependencies with additional models and tools
+
+# Core LangChain
+langchain<1.0
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+
+# PDF and text processing
+pypdf
+reportlab
+
+# Embeddings (upgraded)
+sentence-transformers  # for all-mpnet-base-v2 and cross-encoder
+
+# Vector stores
+chromadb
+
+# BM25 for hybrid search
+rank-bm25
+
+# LLM (larger model)
+transformers
+torch
+accelerate
+
+# Evaluation metrics
+rouge-score
+bert-score
+scikit-learn
+
+# Extractive QA (alternate approach)
+# Uses transformers already installed
+
+# Data processing
+numpy
+pandas
+
+# Jupyter
+ipykernel
+notebook
+
+# Other utilities
+onnxruntime
+tqdm
